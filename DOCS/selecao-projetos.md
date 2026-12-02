@@ -24,7 +24,7 @@ Usar as frases de abertura dos posts como chamada de cada projeto.
 ## Robótica e embarcados (seção compacta)
 
 - [comunication_serial](../../comunication_serial/README.md) — ponte serial ESP32 ↔ ROS 2 com ACK/NACK, exactly-once, watchdog de hardware, zero alocação dinâmica.
-- [opennav_following](../../opennav_following/README.md) — backport do servidor de seguimento do Nav2 para ROS 2 Jazzy, publicado na distro.
+- [opennav_following](../../opennav_following/README.md) — backport do servidor de seguimento do Nav2 para ROS 2 Jazzy, instalado compilando o código-fonte. Não está na distro: o pedido de release ([ros/rosdistro#52776](https://github.com/ros/rosdistro/pull/52776)) foi fechado pela liderança do Nav2, que reserva o prefixo `opennav_*` para o próprio projeto.
 - Melhorias no Route Editor do Nav2 (fork de navigation2). Se houver PR upstream, linkar o PR.
 
 ## Em segundo plano ou fora
